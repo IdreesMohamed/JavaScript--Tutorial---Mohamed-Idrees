@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head >MobHunter</head>
+<body>
+<h1 color="green">`MOBHUNTER`</h1>
+<p>Welcome to Mob Hunter.</p>
+
+<button color="red" type="button" onclick="document.getElementById('kill').innerHTML=MobHunter()"></button>
+<p id="kill"></p>
+</body>
+
+<script>
+function MobHunter(){
+    let loot=[
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Iron Ingot",
+    "Iron Ingot",
+    "Iron Ingot",
+    "Iron bar",
+    "Iron bar",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Iron Ingot",
+    "Iron Ingot",
+    "Iron Ingot",
+    "Iron bar",
+    "Iron bar",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Iron Ingot",
+    "Iron Ingot",
+    "Iron Ingot",
+    "Iron bar",
+    "Iron bar",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Iron Ingot",
+    "Iron Ingot",
+    "Iron Ingot",
+    "Iron bar",
+    "Iron bar",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Rotten Flesh",
+    "Iron Ingot",
+    "Iron Ingot",
+    "Iron Ingot",
+    "Iron bar",
+    "Iron bar",
+    "Diamond"
+];
+    let x=Math.floor(Math.random()*loot.length);
+    
+    if(loot[x]=="Diamond"){
+        return `Woah! You bagged an Diamond.`
+    }
+    else if(loot[x]=="Iron bar"){
+        return `Congratulations! You got Iron.`
+    }
+    else if(loot[x]=="Iron Ingot"){
+        return `Ok! Something useful - Iron ingot`
+    }
+    else{
+        return`Same old things...., Rotten Flesh.`
+    }
+}
+</script>
+</html>
